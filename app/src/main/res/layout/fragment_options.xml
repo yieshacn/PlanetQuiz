@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tv_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Question goes here"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp"
+            android:paddingTop="16dp"/>
+
+        <Button android:id="@+id/btn_mercury" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MERCURY"/>
+        <Button android:id="@+id/btn_venus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="VENUS"/>
+        <Button android:id="@+id/btn_earth" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="EARTH"/>
+        <Button android:id="@+id/btn_mars" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="MARS"/>
+        <Button android:id="@+id/btn_jupiter" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="JUPITER"/>
+        <Button android:id="@+id/btn_saturn" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SATURN"/>
+        <Button android:id="@+id/btn_uranus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="URANUS"/>
+        <Button android:id="@+id/btn_neptune" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="NEPTUNE"/>
+
+    </LinearLayout>
+</ScrollView>

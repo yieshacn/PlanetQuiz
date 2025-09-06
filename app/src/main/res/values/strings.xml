@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Planet Quiz</string>
+
+    <string-array name="questions">
+        <item>What is the largest planet?</item>
+        <item>Which planet has the most moons?</item>
+        <item>Which planet spins on its side?</item>
+    </string-array>
+
+    <string-array name="planets">
+        <item>MERCURY</item>
+        <item>VENUS</item>
+        <item>EARTH</item>
+        <item>MARS</item>
+        <item>JUPITER</item>
+        <item>SATURN</item>
+        <item>URANUS</item>
+        <item>NEPTUNE</item>
+    </string-array>
+
+    <string name="answer_jupiter">Jupiter is the largest planet and is 2.5 times the mass of all the other planets put together.</string>
+    <string name="answer_saturn">Saturn has the most moons and has 82 moons.</string>
+    <string name="answer_uranus">Uranus spins on its side with its axis at nearly a right angle to the Sun.</string>
+
+    <string name="correct">CORRECT!</string>
+    <string name="wrong">WRONG!</string>
+    <string name="back_to_questions">Back to Questions</string>
+</resources>
